@@ -1,0 +1,8 @@
+{
+  "$schema": "../gen/schemas/permission-schema.json",
+  "identifier": "allow-print-receipt",
+  "description": "Allows the print_receipt command",
+  "commands": [
+    "print_receipt"
+  ]
+}
